@@ -1,0 +1,5 @@
+{
+  "name": "Agent Gym",
+  "description": "A platform for creating RL environments and training customer service agents using dialogue traces.",
+  "requestFramePermissions": []
+}
